@@ -1,0 +1,59 @@
+ideas = {
+	country = {
+		TNS_Tighina_Accords = {
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = TNS_tighina_accords
+			modifier = {
+				political_power_gain = 0.05
+			}
+		}
+
+		TNS_Smochinas_Agitation = {
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = TNS_smochinas_agitation
+			modifier = {
+				stability_factor = 0.10
+			}
+		}
+
+		TNS_Ethnic_Turbulence = {
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = ROM_antonescus_territorial_remnant
+			modifier = {
+				stability_factor = -0.35
+				resistance_growth = 0.20
+				required_garrison_factor = 0.20
+			}
+		}
+
+		TNS_Land_Of_Contradictions = {
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = TNS_land_of_contradictions
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.15
+				political_power_gain = -0.10
+			}
+		}
+
+		TNS_Unwanted_Land = {
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = UKR_paradise_undone
+			modifier = {
+				stability_factor = -0.55
+				resistance_growth = 0.35
+				required_garrison_factor = 0.35
+			}
+		}
+	}
+}

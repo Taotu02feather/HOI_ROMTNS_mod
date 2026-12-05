@@ -1,0 +1,21 @@
+﻿l_english:
+ tns_category:0 "Greater Romania"
+ tns_establish_transnistria:0 "The Tighina Accords"
+ tns_establish_transnistria_desc:0 "Between the Dniester and the Southern Bug lies Transnistria — Soviet land taken by the sword. Historically its eastern bank was the Moldavian Autonomous Soviet Republic and the Ukrainian steppe; Romanians had never ruled here. But today the region is in our hands.\n\nThe newly signed Tighina Accords place its administration in Romanian hands. Our governor rules from Odesa and strives to bind this land to Greater Romania.\n\nNow fate has given it to us. This time we shall not stop halfway: the Bug must become Romania's frontier, and Transnistria must be written into the map of Greater Romania."
+
+ tns_admin_reform:0 "Romanisation of the Governorate"
+ tns_admin_reform_desc:0 "Send Romanian administrators, gendarmes and teachers into the governorate. Each round of reform raises compliance in every district."
+ tns_integration_complete:0 "Grant Cores to Transnistria"
+ tns_integration_complete_desc:0 "Once every district has been bound to us, the governorate may be granted cores, turning occupied land into its own home."
+ tns_full_integration:0 "Integrate Transnistria into Romania"
+ tns_full_integration_desc:0 "The governorate has been made ours. At the price of one final effort, its districts can be fully incorporated into Romania itself."
+
+ tns_events.1.t:0 "The Tighina Accords"
+ tns_events.1.d:0 "Today the Romanian tricolour rises again over Tighina. The Transnistria Governorate is reborn and answers to Bucharest.\n\nBut this is conquered Soviet land, not an ancestral Romanian home. In 1941 we administered it and never annexed it; when the front collapsed, we lost it. This time we finish the work. Reform the governorate, raise compliance in every district, and when all of them are bound to us, grant the land its cores — and then bring it fully into Romania. For the Fatherland!"
+ tns_events.1.a:0 "For Greater Romania!"
+ tns_events.2.t:0 "Cores of Transnistria"
+ tns_events.2.d:0 "Every district of the governorate has been bound to Bucharest. Transnistria now holds its own cores — no longer occupied land, but a home of its own within our sphere."
+ tns_events.2.a:0 "The land has its cores."
+ tns_events.3.t:0 "Transnistria Incorporated"
+ tns_events.3.d:0 "The governorate has been fully integrated into Romania. Its districts are Romanian cores, and the Bug now marks Romania's frontier."
+ tns_events.3.a:0 "The Bug is our frontier!"

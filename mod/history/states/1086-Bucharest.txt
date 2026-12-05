@@ -1,0 +1,32 @@
+state = {
+	id = 1086
+	name = "STATE_1086"
+	manpower = 300000
+
+	state_category = city
+
+	history = {
+		owner = ROM
+		victory_points = { 9617 30 }
+		
+		
+		buildings = {
+			infrastructure = 2
+			9617 = {
+							landmark_arcul_de_triumf = {
+								allowed = {
+									has_dlc = "To The Bitter End"
+								}
+								level = 1
+							}
+						}
+		}
+		add_core_of = ROM
+	}
+
+	provinces = {
+		9617
+	}
+
+	local_supplies = 5.0
+}

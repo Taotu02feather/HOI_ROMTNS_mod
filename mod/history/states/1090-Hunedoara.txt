@@ -1,0 +1,24 @@
+state = {
+	id = 1090
+	name = "STATE_1090"
+	manpower = 820000
+
+	state_category = rural
+
+	history = {
+		owner = ROM
+		victory_points = { 9619 6 }
+		victory_points = { 3694 4 }
+		victory_points = { 693 3 }
+						buildings = {
+			infrastructure = 2
+		}
+		add_core_of = ROM
+	}
+
+	provinces = {
+		693 3665 3694 9619 11622
+	}
+
+	local_supplies = 5.0
+}

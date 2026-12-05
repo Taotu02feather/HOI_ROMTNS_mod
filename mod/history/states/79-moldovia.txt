@@ -1,0 +1,40 @@
+state=
+{
+	id=79
+	name="STATE_79"
+	manpower = 3003300 # 2806400
+	
+	resources = {
+		coal = 3 # initial distribution
+	}
+
+	state_category = rural
+	
+	history=
+	{
+		owner = ROM
+		victory_points = { 6706 10 }
+		victory_points = { 9716 10 }
+		victory_points = { 3741 7 }
+		victory_points = { 723 4 }
+		victory_points = { 3728 4 }
+		victory_points = { 6761 3 }
+		victory_points = { 9701 3 }
+		victory_points = { 11534 3 }
+		victory_points = { 6729 2 }
+		victory_points = { 744 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+		}
+		
+		
+		add_core_of = ROM
+	}
+	provinces=
+	{
+723 744 3728 3741 6584 6706 6729 6747 6761 9701 9716 11534 11652 11655 11672 11689 	}
+
+	local_supplies=7.0 
+}

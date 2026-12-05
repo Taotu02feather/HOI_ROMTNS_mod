@@ -1,0 +1,61 @@
+characters = {
+	TNS_gheorghe_alexianu = {
+		name = TNS_gheorghe_alexianu
+		gender = male
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		country_leader = {
+			ideology = neutrality
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	TNS_nichita_smochina = {
+		name = TNS_nichita_smochina
+		gender = male
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_07
+			}
+		}
+		country_leader = {
+			ideology = fascism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	TNS_gherman_pantea = {
+		name = TNS_gherman_pantea
+		gender = male
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_11
+			}
+		}
+		country_leader = {
+			ideology = democratic
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	TNS_grigory_stary = {
+		name = TNS_grigory_stary
+		gender = male
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+			}
+		}
+		country_leader = {
+			ideology = communism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

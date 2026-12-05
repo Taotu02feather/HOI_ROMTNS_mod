@@ -1,0 +1,32 @@
+state=
+{
+	id=78
+	name="STATE_78"
+	manpower = 1443000 # 2296800
+	
+	state_category = town
+	
+	history= {
+		add_core_of = MOL
+		owner = ROM
+		victory_points = { 3577 6 }
+		victory_points = { 414 1 }
+		victory_points = { 11705 1 }
+		
+		
+		
+		
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+		}
+		add_core_of = ROM
+	}
+	provinces = {
+		414 565 3407 3577 6600 11705
+	}
+
+	local_supplies=4.0 
+}

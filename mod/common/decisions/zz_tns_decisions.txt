@@ -1,0 +1,213 @@
+tns_category = {
+
+	tns_establish_transnistria = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+		visible = { tag = ROM }
+
+		available = {
+			owns_state = 192
+			owns_state = 1082
+			owns_state = 1083
+			owns_state = 1084
+			owns_state = 1085
+			NOT = { TNS = { exists = yes } }
+		}
+
+		cost = 50
+
+		complete_effect = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 192
+						state = 1082
+						state = 1083
+						state = 1084
+						state = 1085
+					}
+				}
+				add_core_of = TNS
+			}
+			release = TNS
+			if = {
+				limit = { ROOT = { has_government = democratic } }
+				TNS = { set_politics = { ruling_party = democratic elections_allowed = yes } }
+			}
+			else_if = {
+				limit = { ROOT = { has_government = fascism } }
+				TNS = { set_politics = { ruling_party = fascism elections_allowed = no } }
+			}
+			else_if = {
+				limit = { ROOT = { has_government = communism } }
+				TNS = { set_politics = { ruling_party = communism elections_allowed = yes } }
+			}
+			else = {
+				TNS = { set_politics = { ruling_party = neutrality elections_allowed = no } }
+			}
+			TNS = {
+				add_ideas = {
+					TNS_Tighina_Accords
+					TNS_Smochinas_Agitation
+					TNS_Ethnic_Turbulence
+					TNS_Land_Of_Contradictions
+				}
+				remove_state_core = 192
+				remove_state_core = 1082
+				remove_state_core = 1083
+				remove_state_core = 1084
+				remove_state_core = 1085
+				add_state_claim = 192
+				add_state_claim = 1082
+				add_state_claim = 1083
+				add_state_claim = 1084
+				add_state_claim = 1085
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 1082
+							state = 1083
+							state = 1084
+							state = 1085
+						}
+					}
+					set_compliance = 20
+				}
+				set_capital = {
+					state = 192
+					remember_old_capital = no
+				}
+			}
+			set_autonomy = {
+				target = TNS
+				autonomous_state = autonomy_transnistria_governate
+			}
+			country_event = { id = tns_events.1 days = 1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	tns_admin_reform = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+		visible = {
+			tag = ROM
+			TNS = { exists = yes }
+		}
+
+		available = {
+			TNS = { exists = yes }
+			NOT = { TNS = { has_country_flag = tns_cored } }
+		}
+
+		cost = 50
+		days_re_enable = 45
+
+		complete_effect = {
+			TNS = {
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 1082
+							state = 1083
+							state = 1084
+							state = 1085
+						}
+					}
+					add_compliance = 10
+				}
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	tns_integration_complete = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+		visible = {
+			tag = ROM
+			TNS = { exists = yes }
+		}
+
+		available = {
+			TNS = { exists = yes }
+			NOT = { TNS = { has_country_flag = tns_cored } }
+			NOT = { TNS = { any_owned_state = { state = 192 compliance < 60 } } }
+			NOT = { TNS = { any_owned_state = { state = 1082 compliance < 60 } } }
+			NOT = { TNS = { any_owned_state = { state = 1083 compliance < 60 } } }
+			NOT = { TNS = { any_owned_state = { state = 1084 compliance < 60 } } }
+			NOT = { TNS = { any_owned_state = { state = 1085 compliance < 60 } } }
+		}
+
+		cost = 100
+
+		complete_effect = {
+			TNS = {
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 1082
+							state = 1083
+							state = 1084
+							state = 1085
+						}
+					}
+					add_core_of = TNS
+				}
+				set_country_flag = tns_cored
+			}
+			country_event = { id = tns_events.2 days = 1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	tns_full_integration = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+		visible = {
+			tag = ROM
+			TNS = { exists = yes }
+		}
+
+		available = {
+			TNS = {
+				exists = yes
+				has_country_flag = tns_cored
+			}
+		}
+
+		cost = 150
+
+		complete_effect = {
+			annex_country = {
+				target = TNS
+				transfer_troops = yes
+			}
+			every_state = {
+				limit = {
+						OR = {
+							state = 192
+							state = 1082
+							state = 1083
+							state = 1084
+							state = 1085
+						}
+					}
+				add_core_of = ROM
+			}
+			country_event = { id = tns_events.3 days = 1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+}

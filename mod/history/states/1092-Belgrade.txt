@@ -1,0 +1,23 @@
+state = {
+	id = 1092
+	name = "STATE_1092"
+	manpower = 340690
+
+	state_category = city
+
+	history = {
+		owner = YUG
+		victory_points = { 11586 25 }
+		victory_points = { 11583 4 }
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = YUG
+	}
+
+	provinces = {
+		11583 11586
+	}
+
+	local_supplies = 5.0
+}

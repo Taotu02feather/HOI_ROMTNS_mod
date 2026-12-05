@@ -1,0 +1,25 @@
+# ===== 体积 / 临时产物 =====
+variants/
+patched/
+tools/
+__pycache__/
+*.pyc
+*.log
+
+# ===== docs 全部不公开（本地资料）=====
+docs/
+
+# ===== 第三方素材（本地保留，不进入仓库）=====
+mod/gfx/flags/
+mod/gfx/interface/
+
+# ===== 由游戏本体派生的地图数据 =====
+mod/map/buildings.txt
+
+# ===== 点选器成品（内嵌地图）=====
+picker/*.html
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store

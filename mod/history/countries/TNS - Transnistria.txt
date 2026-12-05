@@ -1,0 +1,11 @@
+set_research_slots = 2
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+recruit_character = TNS_gheorghe_alexianu
+recruit_character = TNS_nichita_smochina
+recruit_character = TNS_gherman_pantea
+recruit_character = TNS_grigory_stary

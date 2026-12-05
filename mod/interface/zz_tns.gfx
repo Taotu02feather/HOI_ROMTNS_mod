@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_TNS_tighina_accords"
+		texturefile = "gfx/interface/ideas/national_spirits/Reich/TNS/idea_TNS_tighina_accords.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TNS_smochinas_agitation"
+		texturefile = "gfx/interface/ideas/national_spirits/Reich/TNS/idea_TNS_smochinas_agitation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TNS_land_of_contradictions"
+		texturefile = "gfx/interface/ideas/national_spirits/Reich/TNS/idea_TNS_land_of_contradictions.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ROM_antonescus_territorial_remnant"
+		texturefile = "gfx/interface/ideas/national_spirits/Reich/ROM/idea_ROM_antonescus_territorial_remnant.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_paradise_undone"
+		texturefile = "gfx/interface/ideas/national_spirits/Reich/UKR/idea_UKR_paradise_undone.dds"
+	}
+	spriteType = {
+		name = "GFX_autonomy_transnistria_governate_icon"
+		textureFile = "gfx/interface/autonomy/autonomy_transnistria_governate.dds"
+	}
+}

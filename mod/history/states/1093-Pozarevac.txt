@@ -1,0 +1,23 @@
+state = {
+	id = 1093
+	name = "STATE_1093"
+	manpower = 247713
+
+	state_category = rural
+
+	history = {
+		owner = YUG
+		victory_points = { 630 1 }
+		victory_points = { 6634 2 }
+				buildings = {
+			infrastructure = 2
+		}
+		add_core_of = YUG
+	}
+
+	provinces = {
+		630 6634
+	}
+
+	local_supplies = 5.0
+}
