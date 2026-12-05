@@ -1,0 +1,121 @@
+tns_debug_category = {
+
+	tns_debug_give_states = {
+		icon = generic_political_actions
+		allowed = { tag = ROM }
+		visible = { tag = ROM }
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			SOV = {
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 834
+							state = 1082
+							state = 1083
+							state = 1084
+						}
+					}
+					transfer_state_to = ROM
+				}
+			}
+			every_state = {
+				limit = {
+						OR = {
+							state = 192
+							state = 834
+							state = 1082
+							state = 1083
+							state = 1084
+						}
+					}
+				set_state_controller_to = ROM
+			}
+		}
+	}
+
+	tns_debug_establish = {
+		icon = generic_political_actions
+		allowed = { tag = ROM }
+		visible = { tag = ROM }
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			every_state = {
+				limit = {
+						OR = {
+							state = 192
+							state = 834
+							state = 1082
+							state = 1083
+							state = 1084
+						}
+					}
+				transfer_state_to = TNS
+				add_compliance = 20
+			}
+			TNS = {
+				add_state_claim = 192
+				add_state_claim = 834
+				add_state_claim = 1082
+				add_state_claim = 1083
+				add_state_claim = 1084
+			}
+			set_autonomy = {
+				target = TNS
+				autonomous_state = autonomy_transnistria_governate
+			}
+		}
+	}
+
+	tns_debug_compliance = {
+		icon = generic_political_actions
+		allowed = { tag = ROM }
+		visible = { tag = ROM }
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			TNS = {
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 834
+							state = 1082
+							state = 1083
+							state = 1084
+						}
+					}
+					set_compliance = 100
+				}
+			}
+		}
+	}
+
+	tns_debug_core = {
+		icon = generic_political_actions
+		allowed = { tag = ROM }
+		visible = { tag = ROM }
+		available = { always = yes }
+		cost = 0
+		complete_effect = {
+			TNS = {
+				every_owned_state = {
+					limit = {
+						OR = {
+							state = 192
+							state = 834
+							state = 1082
+							state = 1083
+							state = 1084
+						}
+					}
+					add_core_of = TNS
+				}
+				set_country_flag = tns_cored
+			}
+		}
+	}
+}

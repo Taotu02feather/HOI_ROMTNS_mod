@@ -52,3 +52,4 @@ TNS = {
 		"Dracul" "Zmeul" "Lupul" "Corbul" "Vulturul" "Fantoma" "Fulgerul" "Spaima" "Soimul" "Nebunul"
 	}
 }
+

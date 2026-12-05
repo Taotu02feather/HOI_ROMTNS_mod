@@ -1,0 +1,6 @@
+﻿l_simp_chinese:
+ tns_debug_category:0 "TNS 调试"
+ tns_debug_give_states:0 "【调试】把五州交给罗马尼亚"
+ tns_debug_establish:0 "【调试】建立德涅斯特里亚"
+ tns_debug_compliance:0 "【调试】顺从度设为 100"
+ tns_debug_core:0 "【调试】给 TNS 加核心"

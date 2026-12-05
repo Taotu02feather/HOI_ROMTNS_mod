@@ -4,81 +4,75 @@ tns_category = {
 		icon = generic_political_actions
 
 		allowed = { tag = ROM }
-		visible = { tag = ROM }
+
+		visible = {
+			tag = ROM
+			NOT = {
+				AND = {
+					192 = { is_controlled_by = TNS }
+					834 = { is_controlled_by = TNS }
+					1082 = { is_controlled_by = TNS }
+					1083 = { is_controlled_by = TNS }
+					1084 = { is_controlled_by = TNS }
+				}
+			}
+			NOT = {
+				AND = {
+					192 = { is_core_of = ROM }
+					834 = { is_core_of = ROM }
+					1082 = { is_core_of = ROM }
+					1083 = { is_core_of = ROM }
+					1084 = { is_core_of = ROM }
+				}
+			}
+		}
 
 		available = {
-			owns_state = 192
-			owns_state = 1082
-			owns_state = 1083
-			owns_state = 1084
-			owns_state = 1085
-			NOT = { TNS = { exists = yes } }
+			192 = { OR = { is_controlled_by = ROM controller = { is_subject_of = ROM } } }
+			834 = { OR = { is_controlled_by = ROM controller = { is_subject_of = ROM } } }
+			1082 = { OR = { is_controlled_by = ROM controller = { is_subject_of = ROM } } }
+			1083 = { OR = { is_controlled_by = ROM controller = { is_subject_of = ROM } } }
+			1084 = { OR = { is_controlled_by = ROM controller = { is_subject_of = ROM } } }
+			NOT = {
+				AND = {
+					192 = { is_controlled_by = TNS }
+					834 = { is_controlled_by = TNS }
+					1082 = { is_controlled_by = TNS }
+					1083 = { is_controlled_by = TNS }
+					1084 = { is_controlled_by = TNS }
+				}
+			}
 		}
 
 		cost = 50
 
 		complete_effect = {
-			every_owned_state = {
+			every_state = {
 				limit = {
-					OR = {
-						state = 192
-						state = 1082
-						state = 1083
-						state = 1084
-						state = 1085
-					}
-				}
-				add_core_of = TNS
-			}
-			release = TNS
-			if = {
-				limit = { ROOT = { has_government = democratic } }
-				TNS = { set_politics = { ruling_party = democratic elections_allowed = yes } }
-			}
-			else_if = {
-				limit = { ROOT = { has_government = fascism } }
-				TNS = { set_politics = { ruling_party = fascism elections_allowed = no } }
-			}
-			else_if = {
-				limit = { ROOT = { has_government = communism } }
-				TNS = { set_politics = { ruling_party = communism elections_allowed = yes } }
-			}
-			else = {
-				TNS = { set_politics = { ruling_party = neutrality elections_allowed = no } }
-			}
-			TNS = {
-				add_ideas = {
-					TNS_Tighina_Accords
-					TNS_Smochinas_Agitation
-					TNS_Ethnic_Turbulence
-					TNS_Land_Of_Contradictions
-				}
-				remove_state_core = 192
-				remove_state_core = 1082
-				remove_state_core = 1083
-				remove_state_core = 1084
-				remove_state_core = 1085
-				add_state_claim = 192
-				add_state_claim = 1082
-				add_state_claim = 1083
-				add_state_claim = 1084
-				add_state_claim = 1085
-				every_owned_state = {
-					limit = {
 						OR = {
 							state = 192
+							state = 834
 							state = 1082
 							state = 1083
 							state = 1084
-							state = 1085
 						}
 					}
-					set_compliance = 20
+				transfer_state_to = TNS
+				add_compliance = 20
+			}
+			TNS = {
+				set_cosmetic_tag = TNS
+				set_party_name = { ideology = fascism name = TNS_fascism_party long_name = TNS_fascism_party_long }
+				clr_country_flag = tns_german_takeover
+				if = {
+					limit = { has_government = fascism }
+					promote_character = { character = TNS_Grigore_Bastan ideology = fascism }
 				}
-				set_capital = {
-					state = 192
-					remember_old_capital = no
-				}
+				add_state_claim = 192
+				add_state_claim = 834
+				add_state_claim = 1082
+				add_state_claim = 1083
+				add_state_claim = 1084
 			}
 			set_autonomy = {
 				target = TNS
@@ -94,14 +88,20 @@ tns_category = {
 		icon = generic_political_actions
 
 		allowed = { tag = ROM }
+
 		visible = {
 			tag = ROM
-			TNS = { exists = yes }
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_cored }
+			}
 		}
 
 		available = {
-			TNS = { exists = yes }
-			NOT = { TNS = { has_country_flag = tns_cored } }
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_cored }
+			}
 		}
 
 		cost = 50
@@ -113,10 +113,10 @@ tns_category = {
 					limit = {
 						OR = {
 							state = 192
+							state = 834
 							state = 1082
 							state = 1083
 							state = 1084
-							state = 1085
 						}
 					}
 					add_compliance = 10
@@ -131,19 +131,30 @@ tns_category = {
 		icon = generic_political_actions
 
 		allowed = { tag = ROM }
+
 		visible = {
 			tag = ROM
-			TNS = { exists = yes }
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_cored }
+				192 = { is_owned_by = TNS }
+				834 = { is_owned_by = TNS }
+				1082 = { is_owned_by = TNS }
+				1083 = { is_owned_by = TNS }
+				1084 = { is_owned_by = TNS }
+			}
 		}
 
 		available = {
-			TNS = { exists = yes }
-			NOT = { TNS = { has_country_flag = tns_cored } }
-			NOT = { TNS = { any_owned_state = { state = 192 compliance < 60 } } }
-			NOT = { TNS = { any_owned_state = { state = 1082 compliance < 60 } } }
-			NOT = { TNS = { any_owned_state = { state = 1083 compliance < 60 } } }
-			NOT = { TNS = { any_owned_state = { state = 1084 compliance < 60 } } }
-			NOT = { TNS = { any_owned_state = { state = 1085 compliance < 60 } } }
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_cored }
+				192 = { is_owned_by = TNS compliance > 59 }
+				834 = { is_owned_by = TNS compliance > 59 }
+				1082 = { is_owned_by = TNS compliance > 59 }
+				1083 = { is_owned_by = TNS compliance > 59 }
+				1084 = { is_owned_by = TNS compliance > 59 }
+			}
 		}
 
 		cost = 100
@@ -154,10 +165,10 @@ tns_category = {
 					limit = {
 						OR = {
 							state = 192
+							state = 834
 							state = 1082
 							state = 1083
 							state = 1084
-							state = 1085
 						}
 					}
 					add_core_of = TNS
@@ -174,15 +185,24 @@ tns_category = {
 		icon = generic_political_actions
 
 		allowed = { tag = ROM }
+
 		visible = {
 			tag = ROM
-			TNS = { exists = yes }
+			TNS = {
+				exists = yes
+				has_country_flag = tns_cored
+			}
 		}
 
 		available = {
 			TNS = {
 				exists = yes
 				has_country_flag = tns_cored
+				192 = { is_owned_by = TNS }
+				834 = { is_owned_by = TNS }
+				1082 = { is_owned_by = TNS }
+				1083 = { is_owned_by = TNS }
+				1084 = { is_owned_by = TNS }
 			}
 		}
 
@@ -197,10 +217,10 @@ tns_category = {
 				limit = {
 						OR = {
 							state = 192
+							state = 834
 							state = 1082
 							state = 1083
 							state = 1084
-							state = 1085
 						}
 					}
 				add_core_of = ROM
@@ -210,4 +230,141 @@ tns_category = {
 
 		ai_will_do = { base = 0 }
 	}
+
+	tns_hass_takeover = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+
+		visible = {
+			tag = ROM
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_german_takeover }
+			}
+			GER = { has_government = fascism }
+			is_in_faction_with = GER
+		}
+
+		available = {
+			TNS = {
+				exists = yes
+				NOT = { has_country_flag = tns_german_takeover }
+			}
+			GER = { has_government = fascism }
+			is_in_faction_with = GER
+		}
+
+		cost = 75
+
+		complete_effect = {
+			TNS = {
+				set_politics = { ruling_party = fascism }
+				add_popularity = { ideology = fascism popularity = 0.30 }
+				promote_character = { character = TNS_Siegfried_Hass ideology = fascism }
+				set_cosmetic_tag = TNS_German
+				set_party_name = { ideology = fascism name = TNS_fascism_party_german long_name = TNS_fascism_party_german_long }
+				set_country_flag = tns_german_takeover
+				192 = { add_compliance = 60 add_resistance = -60 }
+				834 = { add_compliance = 60 add_resistance = -60 }
+				1082 = { add_compliance = 60 add_resistance = -60 }
+				1083 = { add_compliance = 60 add_resistance = -60 }
+				1084 = { add_compliance = 60 add_resistance = -60 }
+			}
+			country_event = { id = tns_events.4 days = 1 }
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+
+	tns_send_manpower = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+
+		visible = {
+			tag = ROM
+			TNS = { exists = yes }
+		}
+
+		available = {
+			TNS = { exists = yes }
+			has_manpower > 4999
+		}
+
+		cost = 25
+		days_re_enable = 30
+
+		complete_effect = {
+			add_manpower = -5000
+			TNS = {
+				add_manpower = 5000
+								192 = { add_compliance = 10 add_resistance = -10 }
+				834 = { add_compliance = 10 add_resistance = -10 }
+				1082 = { add_compliance = 10 add_resistance = -10 }
+				1083 = { add_compliance = 10 add_resistance = -10 }
+				1084 = { add_compliance = 10 add_resistance = -10 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
+	tns_send_equipment = {
+		icon = generic_political_actions
+
+		allowed = { tag = ROM }
+
+		visible = {
+			tag = ROM
+			TNS = { exists = yes }
+		}
+
+		available = {
+			TNS = { exists = yes }
+			OR = {
+				has_equipment = { infantry_equipment > 499 }
+				has_equipment = { infantry_equipment_1 > 499 }
+				has_equipment = { infantry_equipment_2 > 499 }
+				has_equipment = { infantry_equipment_3 > 499 }
+			}
+		}
+
+		cost = 25
+		days_re_enable = 30
+
+		complete_effect = {
+			if = {
+				limit = { has_equipment = { infantry_equipment > 499 } }
+				add_equipment_to_stockpile = { type = infantry_equipment amount = -500 }
+				TNS = { add_equipment_to_stockpile = { type = infantry_equipment amount = 500 } }
+			}
+			else_if = {
+				limit = { has_equipment = { infantry_equipment_1 > 499 } }
+				add_equipment_to_stockpile = { type = infantry_equipment_1 amount = -500 }
+				TNS = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 } }
+			}
+			else_if = {
+				limit = { has_equipment = { infantry_equipment_2 > 499 } }
+				add_equipment_to_stockpile = { type = infantry_equipment_2 amount = -500 }
+				TNS = { add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 500 } }
+			}
+			else_if = {
+				limit = { has_equipment = { infantry_equipment_3 > 499 } }
+				add_equipment_to_stockpile = { type = infantry_equipment_3 amount = -500 }
+				TNS = { add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 500 } }
+			}
+			TNS = {
+								192 = { add_compliance = 10 add_resistance = -10 }
+				834 = { add_compliance = 10 add_resistance = -10 }
+				1082 = { add_compliance = 10 add_resistance = -10 }
+				1083 = { add_compliance = 10 add_resistance = -10 }
+				1084 = { add_compliance = 10 add_resistance = -10 }
+			}
+		}
+
+		ai_will_do = { base = 0 }
+	}
+
 }

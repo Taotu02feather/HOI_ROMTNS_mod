@@ -1,7 +1,7 @@
 ﻿l_simp_chinese:
  TNS:0 "德涅斯特里亚省"
  TNS_DEF:0 "德涅斯特里亚省"
- TNS_ADJ:0 "罗马尼亚"
+ TNS_ADJ:0 "德涅斯特里亚省"
  TNS_German:0 "德涅斯特里亚军事指挥官领地"
  TNS_German_DEF:0 "德涅斯特里亚军事指挥官领地"
  TNS_German_ADJ:0 "德国"
@@ -24,3 +24,29 @@
  TNS_Unwanted_Land_desc:0 "东欧大草原若能说话，那它便是缄默不语的。"
 
  autonomy_transnistria_governate:0 "省区"
+
+ TNS_Victor_Siminel:0 "维克托·西米内尔"
+ TNS_Grigore_Bastan:0 "格里戈雷·巴斯坦"
+ TNS_Gherman_Pantea:0 "盖尔曼·潘特亚"
+ TNS_Siegfried_Hass:0 "西格弗里德·哈斯"
+ TNS_Pridnestrovian_Rada:0 "德涅斯特河沿岸拉达"
+
+ POLITICS_VICTOR_SIMINEL_DESC: "如今的德涅斯特里亚省督是维克托·西米内尔将军。他并未主动争取担任这一职责，但他认为，自己的职责就是完成任务。\n\n西米内尔出身于摩尔达维亚的一个“拉泽西”，也就是自耕农家族，曾在第一次世界大战中立下汗马功劳。在对苏战争期间，他没有进入高级指挥层之中，而是在骑兵部队中服役，任职于罗马尼亚间谍机构，特别情报局的中层。\n\n安东内斯库倒台后，阿夫拉梅斯库内阁于1956年任命西米内尔为特别情报局局长，下令由他负责将反安东内斯库的间谍小组和军队派系重新吸纳进更为广泛的政府机构，因为其存在理由已经消失。西米内尔出色地履行了这一职责，因此尤柳·马纽的政府任命他转任德涅斯特里亚省督。按照西米内尔挂在嘴边的说法，“大杂烩地方的大杂烩政府”。\n\n在西米内尔的领导下，德涅斯特里亚长期抬头的游击队威胁暂时得到了遏制。可尽管取得了这一成功，西米内尔，乃至他的政治上级，都面临着一个问题：这地方究竟还能撑多久？"
+ tns_hass_takeover:0 "柏林的人选"
+ tns_hass_takeover_desc:0 "柏林希望德涅斯特里亚由一个可靠的人来掌管。让帝国代表西格弗里德·哈斯接管省区，可以把这片土地更紧地绑上德国的战车，但也会让它彻底落入柏林的阴影。"
+
+ TNS_neutrality_party:0 "指导委员会"
+ TNS_neutrality_party_long:0 "指导委员会"
+ TNS_democratic_party:0 "德涅斯特里亚民主党"
+ TNS_democratic_party_long:0 "德涅斯特里亚民主党"
+ TNS_fascism_party:0 "指导委员会"
+ TNS_fascism_party_long:0 "指导委员会"
+ TNS_communism_party:0 "罗马尼亚共产党（拉达分部）"
+ TNS_communism_party_long:0 "罗马尼亚共产党（德涅斯特河沿岸拉达分部）"
+ TNS_fascism_party_german:0 "军事管理局"
+ TNS_fascism_party_german_long:0 "军事管理局"
+
+ tns_send_manpower:0 "向德涅斯特里亚派遣人力"
+ tns_send_manpower_desc:0 "罗马尼亚预备役被派往东部，充实省区的驻军。罗马尼亚人的身影让当地局势逐渐平静下来。"
+ tns_send_equipment:0 "向德涅斯特里亚提供步兵装备"
+ tns_send_equipment_desc:0 "一批罗马尼亚步枪与机枪被移交给德涅斯特里亚当局，加强了它对省区的控制。"

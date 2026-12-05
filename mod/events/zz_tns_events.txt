@@ -4,7 +4,7 @@ country_event = {
 	id = tns_events.1
 	title = tns_events.1.t
 	desc = tns_events.1.d
-	picture = GFX_news_event_generic_sign_treaty1
+	picture = GFX_report_event_romania_poland_visit
 	is_triggered_only = yes
 	option = { name = tns_events.1.a }
 }
@@ -13,7 +13,7 @@ country_event = {
 	id = tns_events.2
 	title = tns_events.2.t
 	desc = tns_events.2.d
-	picture = GFX_news_event_generic_rally2
+	picture = GFX_report_event_romanian_parliament
 	is_triggered_only = yes
 	option = { name = tns_events.2.a }
 }
@@ -22,7 +22,16 @@ country_event = {
 	id = tns_events.3
 	title = tns_events.3.t
 	desc = tns_events.3.d
-	picture = GFX_news_event_generic_handshake
+	picture = GFX_report_event_romanian_soldiers
 	is_triggered_only = yes
 	option = { name = tns_events.3.a }
+}
+
+country_event = {
+	id = tns_events.4
+	title = tns_events.4.t
+	desc = tns_events.4.d
+	picture = GFX_report_event_romanian_generals
+	is_triggered_only = yes
+	option = { name = tns_events.4.a }
 }

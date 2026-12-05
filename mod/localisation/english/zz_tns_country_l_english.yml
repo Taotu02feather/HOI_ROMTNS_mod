@@ -1,7 +1,7 @@
 ﻿l_english:
  TNS:0 "Transnistria Governorate"
  TNS_DEF:0 "the Transnistria Governorate"
- TNS_ADJ:0 "Romanian"
+ TNS_ADJ:0 "Transnistria"
  TNS_German:0 "Gebiet des Militärbefehlshabers in Transnistrien"
  TNS_German_DEF:0 "die Gebiet des Militärbefehlshabers in Transnistrien"
  TNS_German_ADJ:0 "German"
@@ -24,3 +24,27 @@
  TNS_Unwanted_Land_desc:0 "If the Pontic Steppe could speak, it would have nothing to say."
 
  autonomy_transnistria_governate:0 "Governorate"
+
+ TNS_Victor_Siminel:0 "Victor Siminel"
+ TNS_Grigore_Bastan:0 "Grigore Bastan"
+ TNS_Gherman_Pantea:0 "Gherman Pântea"
+ TNS_Siegfried_Hass:0 "Siegfried Haß"
+ TNS_Pridnestrovian_Rada:0 "Pridnestrovian Rada"
+ tns_hass_takeover:0 "Berlin's Man"
+ tns_hass_takeover_desc:0 "Berlin wants a reliable hand on the Transnistrian governorate. Installing the Reich's representative, Siegfried Hass, will tie the province closer to the German war effort — and place it firmly under Berlin's shadow."
+
+ TNS_neutrality_party:0 "Consiliul de Direcții"
+ TNS_neutrality_party_long:0 "Consiliul de Direcții"
+ TNS_democratic_party:0 "DPT"
+ TNS_democratic_party_long:0 "Democratic Party of Transnistria"
+ TNS_fascism_party:0 "Consiliul de Direcții"
+ TNS_fascism_party_long:0 "Consiliul de Direcții"
+ TNS_communism_party:0 "PCR (Rada)"
+ TNS_communism_party_long:0 "Romanian Communist Party (Pridnestrovian Rada branch)"
+ TNS_fascism_party_german:0 "Militärverwaltung"
+ TNS_fascism_party_german_long:0 "Militärverwaltung"
+
+ tns_send_manpower:0 "Send Manpower to Transnistria"
+ tns_send_manpower_desc:0 "Romanian reservists are dispatched east to reinforce the governorate's garrisons. The visible presence of Romanian manpower calms the region."
+ tns_send_equipment:0 "Send Infantry Equipment to Transnistria"
+ tns_send_equipment_desc:0 "A shipment of Romanian rifles and machine guns is handed over to the Transnistrian administration, strengthening its grip on the province."

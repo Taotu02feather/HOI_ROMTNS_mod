@@ -1,0 +1,6 @@
+﻿l_english:
+ tns_debug_category:0 "TNS Debug"
+ tns_debug_give_states:0 "[Debug] Give the five states to Romania"
+ tns_debug_establish:0 "[Debug] Establish Transnistria"
+ tns_debug_compliance:0 "[Debug] Set compliance to 100"
+ tns_debug_core:0 "[Debug] Grant cores to TNS"

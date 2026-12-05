@@ -1,59 +1,73 @@
 characters = {
-	TNS_gheorghe_alexianu = {
-		name = TNS_gheorghe_alexianu
+	TNS_Grigore_Bastan = {
+		name = TNS_Grigore_Bastan
 		gender = male
 		portraits = {
-			civilian = {
-				large = GFX_portrait_generic_europe_male_04
-			}
+			civilian = { large = "gfx/leaders/TNS/Portrait_Transnistria_Grigore_Bastan.png" }
 		}
 		country_leader = {
-			ideology = neutrality
+			ideology = fascism_ideology
+			traits = { }
 			expire = "1965.1.1.1"
 			id = -1
 		}
 	}
-
-	TNS_nichita_smochina = {
-		name = TNS_nichita_smochina
+	TNS_Victor_Siminel = {
+		name = TNS_Victor_Siminel
 		gender = male
 		portraits = {
-			civilian = {
-				large = GFX_portrait_generic_europe_male_07
-			}
+			civilian = { large = "gfx/leaders/TNS/Portrait_Transnistria_Victor_Siminel.png" }
 		}
 		country_leader = {
-			ideology = fascism
+			ideology = despotism
+			traits = { }
 			expire = "1965.1.1.1"
 			id = -1
 		}
 	}
-
-	TNS_gherman_pantea = {
-		name = TNS_gherman_pantea
+	TNS_Gherman_Pantea = {
+		name = TNS_Gherman_Pantea
 		gender = male
 		portraits = {
-			civilian = {
-				large = GFX_portrait_generic_europe_male_11
-			}
+			civilian = { large = "gfx/leaders/TNS/Portrait_Transnistria_Gherman_Pantea.png" }
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = conservatism
+			traits = { }
 			expire = "1965.1.1.1"
 			id = -1
 		}
 	}
-
-	TNS_grigory_stary = {
-		name = TNS_grigory_stary
+	TNS_Siegfried_Hass = {
+		name = TNS_Siegfried_Hass
 		gender = male
 		portraits = {
-			civilian = {
-				large = GFX_portrait_generic_europe_male_02
-			}
+			civilian = { large = "gfx/leaders/TNS/Portrait_Transnistria_Siegfried_Hass.png" }
 		}
 		country_leader = {
-			ideology = communism
+			ideology = fascism_ideology
+			traits = { }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { politically_connected }
+		}
+	}
+	TNS_Pridnestrovian_Rada = {
+		name = TNS_Pridnestrovian_Rada
+		gender = male
+		portraits = {
+			civilian = { large = "gfx/leaders/TNS/Portrait_Transnistria_Pridnestrovian_Rada.png" }
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { }
 			expire = "1965.1.1.1"
 			id = -1
 		}

@@ -1,4 +1,0 @@
-TNS = {
-	color = rgb { 223 190 103 }
-	color_ui = rgb { 223 190 103 }
-}

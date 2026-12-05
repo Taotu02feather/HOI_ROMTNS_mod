@@ -1,0 +1,5 @@
+﻿l_english:
+ tns_events.4.t:0 "The German Shadow over Transnistria"
+ tns_events.4.d:0 "Siegfried Hass, the Reich's man, has taken over the governorate. German orders now flow through Tighina, and the local administration bends to Berlin."
+ tns_events.4.a:0 "As Berlin wills."
+ tns_hass_takeover:0 "Install Siegfried Hass"
